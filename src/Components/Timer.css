@@ -1,0 +1,37 @@
+#navbar{
+    white-space: nowrap;
+    display: inline-block;
+}
+
+/* .nav>li {
+    display: inline-block;
+    width:initial;
+    /* float:left; 
+    white-space: nowrap;
+  } */
+
+#currentTime{
+    margin-left: -400px;
+}
+
+#countDownTimer{
+    margin-top: -40px;
+}
+
+
+.but{
+    border: none;
+    color: whitesmoke;
+    border-radius: 10px 10px 10px 10px;
+    height: 25px;
+}
+#reset{
+     background-color: #26a0b6;
+}
+
+#logout{
+     background-color: #ec3d07;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
